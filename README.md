@@ -1,4 +1,4 @@
-# GenAI Deal Intelligence Engine (Free Tier Version)
+# GenAI Deal Intelligence Engine
 
 This is the Proof of Concept (POC) implementation using **Free APIs**.
 
